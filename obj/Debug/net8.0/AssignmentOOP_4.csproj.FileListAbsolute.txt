@@ -1,0 +1,15 @@
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\bin\Debug\net8.0\AssignmentOOP_4.exe
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\bin\Debug\net8.0\AssignmentOOP_4.deps.json
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\bin\Debug\net8.0\AssignmentOOP_4.runtimeconfig.json
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\bin\Debug\net8.0\AssignmentOOP_4.dll
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\bin\Debug\net8.0\AssignmentOOP_4.pdb
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.AssemblyInfoInputs.cache
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.AssemblyInfo.cs
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.csproj.CoreCompileInputs.cache
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.dll
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\refint\AssignmentOOP_4.dll
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.pdb
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.genruntimeconfig.cache
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\ref\AssignmentOOP_4.dll
+D:\c#\AssignmentOOP_4\AssignmentOOP_4\obj\Debug\net8.0\AssignmentOOP_4.sourcelink.json
